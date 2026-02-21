@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samurai Store - Катаны и клинки</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Шапка сайта с навигацией -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="logo">
+                <span class="logo-text">侍</span>
+                <span>SamuraiStore</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#catalog">Каталог</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+            <button class="cart-btn" id="cartToggle">
+                <span class="cart-icon">🛒</span>
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Главный экран (Hero Section) -->
+    <section class="hero">
+        <div class="hero-content container">
+            <h1 class="hero-title">Путь Воина начинается с клинка</h1>
+            <p class="hero-subtitle">Подлинные японские катаны, вакидзаси и танто. Традиционная ковка, лучшая сталь.</p>
+            <a href="#catalog" class="btn btn-primary">Выбрать оружие</a>
+        </div>
+    </section>
+
+    <!-- Каталог товаров -->
+    <section id="catalog" class="catalog">
+        <div class="container">
+            <h2 class="section-title">Наши <span>клинки</span></h2>
+            <div class="product-grid" id="productGrid">
+                <!-- Карточки товаров будут вставляться через JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section id="about" class="features">
+        <div class="container">
+            <h2 class="section-title">Почему <span>мы?</span></h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚔️</div>
+                    <h3>Ручная ковка</h3>
+                    <p>Каждый меч создается мастером по технологиям 15 века.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🗡️</div>
+                    <h3>Заточка Хонзукури</h3>
+                    <p>Острота клинка позволяет разрезать шелковый платок на лету.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎴</div>
+                    <h3>Сертификаты</h3>
+                    <p>Каждое оружие имеет сертификат подлинности из Японии.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма обратной связи / Контакты -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Свяжитесь <span>с нами</span></h2>
+            <div class="contact-wrapper">
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="email" placeholder="Email" required>
+                    <textarea placeholder="Сообщение (например, вопрос о наличии)" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Отправить запрос</button>
+                </form>
+                <div class="contact-info">
+                    <p><strong>📍 Адрес:</strong> Москва, ул. Самурайская, 1</p>
+                    <p><strong>📞 Телефон:</strong> +7 (999) 123-45-67</p>
+                    <p><strong>✉️ Email:</strong> info@samurai-store.ru</p>
+                    <p><strong>🕒 Время работы:</strong> Пн-Пт 10:00 - 20:00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Модальное окно корзины -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-modal-content">
+            <div class="cart-modal-header">
+                <h3>Ваша корзина</h3>
+                <button class="close-btn" id="closeCart">&times;</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <p class="empty-cart">Корзина пуста. Выберите меч!</p>
+            </div>
+            <div class="cart-total">
+                <strong>Итого:</strong> <span id="cartTotal">0</span> ₽
+            </div>
+            <button class="btn btn-primary checkout-btn" id="checkoutBtn">Оформить заказ</button>
+        </div>
+    </div>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 SamuraiStore. Все права защищены. Bushido - путь чести.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
